@@ -1,5 +1,28 @@
 # [📚  Beginners Guide](https://fmhy.net/beginners-guide)
 
+For an **AI-powered HTML editor with built-in browser preview and internal search**, all running directly in your browser without needing third-party tools, the best option is:
+
+---
+
+### 🌐 **Liveweave**
+- **In-browser AI editor** with real-time HTML, CSS, and JavaScript preview. 
+- **Live visual preview** updates instantly as you code — no external browser tab needed. 
+- AI generates code snippets, explains HTML/CSS/JS, and helps debug.
+- Includes **search, formatting, and export tools**. 
+- No installation — works entirely in your browser.
+- 🔗 [https://liveweave.com](https://liveweave.com)
+
+---
+
+### ✅ Also Recommended: **MyMap.AI HTML Generator**
+- AI generates clean HTML from natural language.
+- Built-in **Google/Bing web search** to pull latest coding standards. 
+- Edit and preview code in-browser.
+- Free tier available.
+- 🔗 [https://www.mymap.ai/html-code-generator](https://www.mymap.ai/html-code-generator)
+
+
+
 **A Guide for Beginners + FAQs**
 
 ***
